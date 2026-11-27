@@ -50,6 +50,17 @@ Crie o arquivo `.env` a partir do modelo:
 Copy-Item .env.example .env
 ```
 
+**Windows CMD:**
+
+```cmd
+copy .env.example .env
+```
+
+**Linux / macOS:**
+
+```bash
+cp .env.example .env
+```
 Configure as credenciais necessárias no arquivo `.env`.
 
 ### Passo 3 — Baixar e iniciar o PostgreSQL
